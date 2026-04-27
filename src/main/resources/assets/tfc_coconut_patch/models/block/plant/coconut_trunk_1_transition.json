@@ -1,0 +1,20 @@
+{
+  "textures": {
+    "bark": "tfc_coconut_patch:block/fruit_tree/coconut_branch_side",
+    "particle": "tfc_coconut_patch:block/fruit_tree/coconut_branch_side"
+  },
+  "elements": [
+    {
+      "from": [6.1, 0, 6.1],
+      "to": [9.9, 12, 9.9],
+      "faces": {
+        "north": {"uv": [0, 0, 3.8, 12], "texture": "#bark"},
+        "east": {"uv": [0, 0, 3.8, 12], "texture": "#bark"},
+        "south": {"uv": [0, 0, 3.8, 12], "texture": "#bark"},
+        "west": {"uv": [0, 0, 3.8, 12], "texture": "#bark"},
+        "up": {"uv": [0, 0, 3.8, 3.8], "texture": "#bark"},
+        "down": {"uv": [0, 0, 3.8, 3.8], "texture": "#bark"}
+      }
+    }
+  ]
+}

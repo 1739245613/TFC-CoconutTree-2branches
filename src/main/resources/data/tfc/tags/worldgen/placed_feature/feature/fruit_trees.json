@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "tfc_coconut_patch:plant/coconut_palm",
+    "tfc_coconut_patch:plant/coconut_palm_sparse"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "tfc_coconut_patch:block/fruit_tree/coconut_sapling"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "tfc_coconut_patch:block/plant/coconut_trunk_0",
+  "textures": {
+    "particle": "tfc_coconut_patch:block/fruit_tree/coconut_branch",
+    "0": "tfc_coconut_patch:block/fruit_tree/coconut_branch"
+  }
+}

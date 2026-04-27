@@ -1,0 +1,16 @@
+{
+  "multipart": [
+    {
+      "when": { "stage": "0" },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_0_dead" }
+    },
+    {
+      "when": { "stage": "1" },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_1_dead" }
+    },
+    {
+      "when": { "stage": "2" },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_2_dead" }
+    }
+  ]
+}

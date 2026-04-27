@@ -1,0 +1,12 @@
+{
+  "type": "tfc_coconut_patch:coconut_palm",
+  "config": {
+    "state": {
+      "Name": "tfc_coconut_patch:plant/coconut_plant",
+      "Properties": {
+        "stage": "0",
+        "lifecycle": "healthy"
+      }
+    }
+  }
+}

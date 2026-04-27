@@ -1,0 +1,20 @@
+{
+  "block.tfc_coconut_patch.plant.coconut_plant": "Coconut Palm",
+  "block.tfc_coconut_patch.plant.dead_coconut_plant": "Dead Coconut Palm",
+  "block.tfc_coconut_patch.plant.coconut_sapling": "Coconut Palm Sapling",
+  "item.tfc_coconut_patch.food.coconut": "Whole Coconut",
+  "item.tfc_coconut_patch.food.open_coconut": "Coconut",
+  "tooltip.tfc_coconut_patch.coconut_requirements": "Fruiting needs hydration %1$s%%+ and %2$s degrees+",
+  "tooltip.tfc_coconut_patch.sapling_space_requirement": "Growth needs %1$s open blocks above the sapling, plus %2$s reserved block on top",
+  "tooltip.tfc_coconut_patch.sapling_space_ready": "Current space: can grow",
+  "tooltip.tfc_coconut_patch.sapling_space_blocked": "Current space: main growth column is blocked",
+  "tooltip.tfc_coconut_patch.sapling_headroom_blocked": "Current space: reserved top space is blocked",
+  "tooltip.tfc_coconut_patch.sapling_blocked_pos": "Blocking position: %1$s",
+  "tooltip.tfc_coconut_patch.coconut_shift.summary1": "Survival: %1$s degrees+, hydration %2$s%%+",
+  "tooltip.tfc_coconut_patch.coconut_shift.summary2": "Fruiting: %1$s degrees+, hydration %2$s%%+, year-round",
+  "tooltip.tfc_coconut_patch.coconut_shift.summary3": "Cycle: sapling %1$s, fruit set %2$s, ripen %3$s",
+  "tooltip.tfc_coconut_patch.whole_coconut.sapling": "Can be crafted with fertilizer into a coconut sapling",
+  "tooltip.tfc_coconut_patch.whole_coconut.open_hand": "Right-click it while holding a chisel to open it",
+  "tooltip.tfc_coconut_patch.whole_coconut.open_crafting": "Or craft it with a chisel to get 2 coconuts",
+  "itemGroup.tfc_coconut_patch": "TFC Coconut Patch"
+}

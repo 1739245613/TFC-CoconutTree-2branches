@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "plant": "tfc_coconut_patch:block/fruit_tree/coconut_sapling",
+    "dirt": "tfc:block/dirt/entisol"
+  }
+}
