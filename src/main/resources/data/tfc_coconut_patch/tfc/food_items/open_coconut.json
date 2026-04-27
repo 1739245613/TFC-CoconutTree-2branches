@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "tfc_coconut_patch:food/open_coconut"
+  },
+  "hunger": 4,
+  "water": 15.0,
+  "saturation": 0.6,
+  "fruit": 1.0,
+  "decay_modifier": 3.142857
+}

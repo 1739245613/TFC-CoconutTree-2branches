@@ -1,0 +1,8 @@
+{
+  "parent": "tfc_coconut_patch:block/plant/coconut_trunk_1",
+  "textures": {
+    "particle": "tfc_coconut_patch:block/fruit_tree/coconut_dry_leaves",
+    "0": "tfc_coconut_patch:block/fruit_tree/coconut_branch",
+    "1_0": "tfc_coconut_patch:block/fruit_tree/coconut_dry_leaves"
+  }
+}

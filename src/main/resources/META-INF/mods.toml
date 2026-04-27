@@ -1,0 +1,49 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "tfc_coconut_patch"
+version = "${file.jarVersion}"
+displayName = "群峦椰子树拓展-TFC CoconutTree"
+authors = "交错次元"
+credits = "美术支持: ah_liu22"
+description = '''
+为 TerraFirmaCraft 添加可种植、可生长、可结果的椰子树，并兼容 Firmalife 与温室补丁的温度判定。
+Adds plantable coconut trees to TerraFirmaCraft, with optional Firmalife and greenhouse patch compatibility.
+'''
+
+[[dependencies.tfc_coconut_patch]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfc_coconut_patch]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfc_coconut_patch]]
+modId = "tfc"
+mandatory = true
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfc_coconut_patch]]
+modId = "firmalife"
+mandatory = false
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfc_coconut_patch]]
+modId = "firmalife_greenhouse_patch"
+mandatory = false
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"

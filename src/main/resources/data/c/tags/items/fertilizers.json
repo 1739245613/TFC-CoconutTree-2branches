@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:compost",
+    "tfc:groundcover/guano",
+    {
+      "id": "firmalife:jar/compost",
+      "required": false
+    },
+    {
+      "id": "firmalife:jar/guano",
+      "required": false
+    }
+  ]
+}

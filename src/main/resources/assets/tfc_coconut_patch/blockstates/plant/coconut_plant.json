@@ -1,0 +1,70 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "stage": "0",
+        "mature": "false"
+      },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_0_young" }
+    },
+    {
+      "when": {
+        "stage": "0",
+        "mature": "true"
+      },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_0_mature" }
+    },
+    {
+      "when": { "stage": "1" },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_1_transition" }
+    },
+    {
+      "when": { "stage": "1" },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_1_top" }
+    },
+    {
+      "when": { "stage": "1" },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_1_crown" }
+    },
+    {
+      "when": {
+        "stage": "1",
+        "lifecycle": "flowering"
+      },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_2_flowering" }
+    },
+    {
+      "when": {
+        "stage": "1",
+        "lifecycle": "fruiting"
+      },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_2_fruiting" }
+    },
+    {
+      "when": { "stage": "2" },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_2_transition" }
+    },
+    {
+      "when": { "stage": "2" },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_2_top" }
+    },
+    {
+      "when": { "stage": "2" },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_2_crown" }
+    },
+    {
+      "when": {
+        "stage": "2",
+        "lifecycle": "flowering"
+      },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_2_flowering" }
+    },
+    {
+      "when": {
+        "stage": "2",
+        "lifecycle": "fruiting"
+      },
+      "apply": { "model": "tfc_coconut_patch:block/plant/coconut_trunk_2_fruiting" }
+    }
+  ]
+}

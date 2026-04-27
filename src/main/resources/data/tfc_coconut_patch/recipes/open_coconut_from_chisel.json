@@ -1,0 +1,25 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "item": "tfc_coconut_patch:food/coconut"
+    },
+    {
+      "tag": "tfc:chisels"
+    }
+  ],
+  "primary_ingredient": {
+    "tag": "tfc:chisels"
+  },
+  "remainder": {
+    "modifiers": [
+      {
+        "type": "tfc:damage_crafting_remainder"
+      }
+    ]
+  },
+  "result": {
+    "count": 2,
+    "item": "tfc_coconut_patch:food/open_coconut"
+  }
+}
